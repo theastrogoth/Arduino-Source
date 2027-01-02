@@ -1846,6 +1846,8 @@ file(GLOB LIBRARY_SOURCES
     Source/PokemonBDSP/Rng/PokemonBDSP_BlinkRecovery_Tests.h
     Source/PokemonBDSP/Rng/PokemonBDSP_BoxDrawing.cpp
     Source/PokemonBDSP/Rng/PokemonBDSP_BoxDrawing.h
+    Source/PokemonBDSP/Rng/PokemonBDSP_DexTrips.cpp
+    Source/PokemonBDSP/Rng/PokemonBDSP_DexTrips.h
     Source/PokemonBDSP/Rng/PokemonBDSP_RngCalibration.cpp
     Source/PokemonBDSP/Rng/PokemonBDSP_RngCalibration.h
     Source/PokemonBDSP/Rng/PokemonBDSP_RngDatabases.cpp
@@ -1858,6 +1860,8 @@ file(GLOB LIBRARY_SOURCES
     Source/PokemonBDSP/Rng/PokemonBDSP_StateReidentifier.h
     Source/PokemonBDSP/Rng/PokemonBDSP_StateSolver.cpp
     Source/PokemonBDSP/Rng/PokemonBDSP_StateSolver.h
+    Source/PokemonBDSP/Rng/PokemonBDSP_TargetAdvancer.cpp
+    Source/PokemonBDSP/Rng/PokemonBDSP_TargetAdvancer.h
     Source/VideoGames/PokemonChampions/Inference/PokemonChampions_BattleFormatReader.cpp
     Source/VideoGames/PokemonChampions/Inference/PokemonChampions_BattleFormatReader.h
     Source/VideoGames/PokemonChampions/Inference/PokemonChampions_BattleHudReader.cpp
